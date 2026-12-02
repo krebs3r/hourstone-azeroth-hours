@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+- Declare Retail interface 120107 so WoW 12.1.7 no longer lists Hourstone as out of date. 120105 stays, because Blizzard's version service still lists 12.1.5 for its cn, kr, tw and sg regions on 2 December 2026. Mists Classic 5.5.4, TBC Anniversary 2.5.6, Classic Era 1.15.9 and WoW: Forever 1.60.1 keep their numbers. The CurseForge upload marks the file for 12.1.7 and 12.1.5.
+- Check Hourstone against Blizzard's UI source of 12.1.5 and 12.1.7; no code had to change:
+  - The redesigned top of Retail's minimap (zone text, tracking, mail and indicator icons, clock, instance difficulty and a new event button) leaves the `Minimap` frame that carries Hourstone's minimap button unchanged in size, anchor and level. The new event button sits at the left edge of the ring, away from the button's default place at the lower left.
+  - The Addons menu button has new art states and its own tooltip handlers. `AddonCompartmentFrame:RegisterAddon` and the click, enter and leave callbacks of an entry are unchanged.
+  - The GUIDs of creatures, pets, vehicles, game objects and casts are now obfuscated. Hourstone keys characters only by the player's own GUID, which is not affected.
+  - TOC lines with variables such as `[Game]` or `[Family]` are now skipped; Hourstone's TOC has none.
+  - None of the other APIs, events, templates and frame layouts Hourstone uses changed. `PLAYER_LEVEL_UP` reports one more value after the level, which Hourstone does not read.
+- Simulate Retail as 12.1.7.
+- Hourstone_Sync, the data addon written by Hourstone Companion 0.2.2, still declares 120105 only, so WoW 12.1.7 lists it as out of date and loads it only with "Load out of date AddOns" turned on, until a Companion update declares 120107.
+
 ## 0.4.2 — 2026-11-19
 
 - New name: **Hourstone – Azeroth Playtime Tracker**. The addon list, the window title, WoW: Forever's title strip and the tooltips of the minimap button and the Addons menu show it; the addon folder, your saved data, `/hourstone` and `/azerothhours` stay as they are.

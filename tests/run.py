@@ -22,7 +22,7 @@ def font(path,size):
 def measure(path,size,text):
     return font(path,size).getlength(re.sub(r"\|c[0-9a-fA-F]{8}|\|r","",text))/64
 
-INTERFACES = {1: 120105, 19: 50504, 5: 20506, 2: 11509}
+INTERFACES = {1: 120107, 19: 50504, 5: 20506, 2: 11509}
 FOREVER = 16001
 # WoW: Forever builds since 1.60.1.70170 report WOW_PROJECT_CAMELOT, not MAINLINE.
 CAMELOT = 18

@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.4.3 — 2026-12-02
 
 - Declare Retail interface 120107 so WoW 12.1.7 no longer lists Hourstone as out of date. 120105 stays, because Blizzard's version service still lists 12.1.5 for its cn, kr, tw and sg regions on 2 December 2026. Mists Classic 5.5.4, TBC Anniversary 2.5.6, Classic Era 1.15.9 and WoW: Forever 1.60.1 keep their numbers. The CurseForge upload marks the file for 12.1.7 and 12.1.5.
 - Check Hourstone against Blizzard's UI source of 12.1.5 and 12.1.7; no code had to change:
@@ -10,6 +10,7 @@
   - TOC lines with variables such as `[Game]` or `[Family]` are now skipped; Hourstone's TOC has none.
   - None of the other APIs, events, templates and frame layouts Hourstone uses changed. `PLAYER_LEVEL_UP` reports one more value after the level, which Hourstone does not read.
 - Simulate Retail as 12.1.7.
+- Record the author's in-game test of this build in Retail 12.1.7.71240 on 2 December 2026: the addon list no longer marks Hourstone as out of date, and the time played view, the Progress view, the Addons menu entry and the minimap button on the redesigned minimap work.
 - Hourstone_Sync, the data addon written by Hourstone Companion 0.2.2, still declares 120105 only, so WoW 12.1.7 lists it as out of date and loads it only with "Load out of date AddOns" turned on, until a Companion update declares 120107.
 
 ## 0.4.2 — 2026-11-19

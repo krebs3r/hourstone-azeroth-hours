@@ -79,7 +79,7 @@ Repeated observations of the same character are merged, never added. Confirmed s
 
 | Client family | Declared interface |
 | --- | ---: |
-| Retail | 120105 |
+| Retail | 120107, 120105 |
 | Mists of Pandaria Classic | 50504 |
 | Burning Crusade Classic Anniversary | 20506 |
 | Classic Era | 11509 |

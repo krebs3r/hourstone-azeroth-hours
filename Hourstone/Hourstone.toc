@@ -1,4 +1,4 @@
-## Interface: 120105, 50504, 20506, 11509, 16001
+## Interface: 120107, 120105, 50504, 20506, 11509, 16001
 ## Title: Hourstone - Azeroth Playtime Tracker
 ## Notes: Your characters. Your time. Account-wide character playtime tracker.
 ## Notes-deDE: Deine Charaktere. Deine Spielzeit. Spielzeit aller erfassten Charaktere.
